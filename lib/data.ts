@@ -23,3 +23,4 @@ export const suggestedPrompts: string[] = [
   "Looking for a group to do Pomodoro sessions together",
   "I have a big exam in 2 weeks — need urgent accountability!",
 ];
+// fix later
