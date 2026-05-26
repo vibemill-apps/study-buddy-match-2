@@ -24,3 +24,4 @@ export const suggestedPrompts: string[] = [
   "I have a big exam in 2 weeks — need urgent accountability!",
 ];
 // fix later
+// trying
